@@ -4,7 +4,7 @@ import { CalendarHeart, Stethoscope, Phone, ShieldCheck, Sparkles, Award } from 
 
 export default function Hero() {
   return (
-    <section id="home" className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+    <section id="home" className="relative pt-32 pb-20 lg:pt-24 lg:pb-28 overflow-hidden">
       {/* background */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-secondary/50 via-white to-white" />
       <div className="absolute inset-0 -z-10 bg-grid opacity-60" />
@@ -85,7 +85,7 @@ export default function Hero() {
           <div className="relative grid grid-cols-5 grid-rows-6 gap-3 h-[440px] sm:h-[520px]">
             <div className="col-span-3 row-span-4 rounded-3xl overflow-hidden shadow-2xl shadow-primary/15 ring-1 ring-primary/10">
               <img
-                src="https://images.pexels.com/photos/6849544/pexels-photo-6849544.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                src="https://images.pexels.com/photos/3763582/pexels-photo-3763582.jpeg"
                 alt="Mother lovingly holding her newborn baby"
                 className="h-full w-full object-cover"
               />
@@ -99,7 +99,7 @@ export default function Hero() {
             </div>
             <div className="col-span-2 row-span-3 rounded-3xl overflow-hidden shadow-xl shadow-primary/10 ring-1 ring-primary/10">
               <img
-                src="https://images.pexels.com/photos/7108324/pexels-photo-7108324.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                src="https://images.pexels.com/photos/14267573/pexels-photo-14267573.jpeg"
                 alt="Modern clinic interior"
                 className="h-full w-full object-cover"
               />

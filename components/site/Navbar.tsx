@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X, HeartPulse, CalendarHeart } from "lucide-react";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 const navLinks = [
   { label: "Home", href: "#home" },
@@ -31,24 +32,39 @@ export default function Navbar() {
         "fixed top-0 inset-x-0 z-50 transition-all duration-300",
         scrolled
           ? "bg-white/85 backdrop-blur-lg shadow-[0_4px_30px_-12px_rgba(13,148,136,0.25)] border-b border-primary/10"
-          : "bg-transparent"
+          : "bg-transparent",
       )}
     >
       <nav className="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
-        <a href="#home" className="flex items-center gap-2.5 group" aria-label="LifeSpring Home">
-          <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-primary to-teal-600 text-white shadow-lg shadow-primary/30 transition-transform group-hover:scale-105">
-            <HeartPulse className="h-6 w-6" strokeWidth={2.2} />
+
+        <a
+          href="#home"
+          className="group flex items-center gap-2.5"
+          aria-label="LifeSpring Home"
+        >
+          {/* Logo */}
+          <span className="relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-br from-primary to-teal-600 shadow-lg shadow-primary/30 transition-transform duration-300 group-hover:scale-105">
+            <Image
+              src="/logo.jpg"
+              alt="LifeSpring Fertility & IVF Centre logo"
+              fill
+              priority
+              className="object-contain"
+              sizes="44px"
+            />
           </span>
+
+          {/* Brand */}
           <span className="flex flex-col leading-tight">
-            <span className="font-display text-lg sm:text-xl font-bold text-foreground tracking-tight">
+            <span className="font-display text-lg font-bold tracking-tight text-foreground sm:text-xl">
               LifeSpring
             </span>
-            <span className="text-[11px] font-medium tracking-wide text-primary uppercase">
+
+            <span className="text-[11px] font-medium uppercase tracking-wide text-primary">
               Fertility &amp; IVF Centre
             </span>
           </span>
         </a>
-
         <ul className="hidden lg:flex items-center gap-1">
           {navLinks.map((link) => (
             <li key={link.href}>
@@ -61,7 +77,6 @@ export default function Navbar() {
             </li>
           ))}
         </ul>
-
         <div className="hidden lg:block">
           <a
             href="#contact"
@@ -71,14 +86,17 @@ export default function Navbar() {
             Book Appointment
           </a>
         </div>
-
         <button
           className="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-xl bg-secondary/70 text-foreground"
           onClick={() => setMobileOpen((v) => !v)}
           aria-label="Toggle menu"
           aria-expanded={mobileOpen}
         >
-          {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          {mobileOpen ? (
+            <X className="h-5 w-5" />
+          ) : (
+            <Menu className="h-5 w-5" />
+          )}
         </button>
       </nav>
 

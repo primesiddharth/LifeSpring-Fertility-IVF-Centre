@@ -35,7 +35,7 @@ const faqs = [
 
 export default function FAQ() {
   return (
-    <section id="faqs" className="py-20 lg:py-28 bg-white relative overflow-hidden">
+    <section id="faqs" className="py-20 lg:py-10 bg-white relative overflow-hidden">
       <div className="absolute -top-20 right-0 h-72 w-72 rounded-full bg-accent/30 blur-3xl -z-10" />
 
       <div className="max-w-3xl mx-auto px-5 sm:px-8">

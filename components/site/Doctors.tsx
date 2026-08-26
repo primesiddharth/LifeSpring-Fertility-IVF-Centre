@@ -6,14 +6,14 @@ const doctors = [
     role: "IVF & Reproductive Medicine Specialist",
     qual: "MD, DGO, Fellowship in Reproductive Medicine",
     exp: "18+ years",
-    img: "https://images.pexels.com/photos/8459997/pexels-photo-8459997.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    img: "https://images.pexels.com/photos/8376154/pexels-photo-8376154.jpeg",
   },
   {
     name: "Dr. Vikram Rao",
     role: "Consultant Andrologist & Embryologist",
     qual: "MS, PhD in Clinical Embryology",
     exp: "16+ years",
-    img: "https://images.pexels.com/photos/32254658/pexels-photo-32254658.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    img: "https://images.pexels.com/photos/19438560/pexels-photo-19438560.jpeg",
   },
   {
     name: "Dr. Meera Krishnan",

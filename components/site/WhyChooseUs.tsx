@@ -11,7 +11,7 @@ const reasons = [
 
 export default function WhyChooseUs() {
   return (
-    <section id="why-us" className="py-20 lg:py-28 bg-white relative overflow-hidden">
+    <section id="why-us" className="py-20 lg:py-10 bg-white relative overflow-hidden">
       <div className="absolute -top-20 -left-32 h-80 w-80 rounded-full bg-primary/8 blur-3xl -z-10" />
 
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
